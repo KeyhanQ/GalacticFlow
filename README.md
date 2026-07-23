@@ -67,6 +67,9 @@ within:
 | u, vertical centerline | 4.7834e-02 | 1.0233e-01 |
 | v, horizontal centerline | 6.3105e-02 | 9.6927e-02 |
 
+## Status
+Actively extending beyond the cavity solver — more flow cases in progress.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
