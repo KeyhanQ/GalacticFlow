@@ -112,7 +112,7 @@ for step in range(nsteps):
     u[:, 1:-1] -= dt / rho * (p[:, 1:] - p[:, :-1]) / h
     v[1:-1, :] -= dt / rho * (p[1:, :] - p[:-1, :]) / h
 
-    if step % 400 == 0:
+    if step % 400 == 0 or step == nsteps - 1:
         div_before = np.abs(divergence(u_star, v_star)).max()
         div_after = np.abs(divergence(u, v)).max()
         print(f"Step {step}: max div before = {div_before:.3e}, after = {div_after:.3e}")
